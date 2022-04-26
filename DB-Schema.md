@@ -1,3 +1,5 @@
+## https://dbdiagram.io/d/6268779e95e7f23c617b522e
+
 ***
 #### `1 - Feature: Photos - Required 1st feature with Full CRUD`
 - C - User can add photos with a title
