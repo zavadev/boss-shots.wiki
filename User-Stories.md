@@ -58,9 +58,6 @@
 
 
 
-
-
-
 * As a logged in user, I can add  a new photo change it or delete it  :
     * When I'm on the /photos page:
         * I can click on the "Add new Photo" button  to post new photo
@@ -91,8 +88,22 @@
         *  I can click  "Edit" button  that will allow  me to change album title 
             * After successfully  editing   album " Success" massage  will show up  and  it will redirect me to this album
 
-    
- 
+**Comments**
+
+
+
+
+
+* As a logged in user, I can  comment on  photos  edit my comment and delete it 
+    * When I’m on the /photos/:photoId page:
+        * I can  see all comments for that photo
+        * I can add new comment for this  photo by clicking "Add Comment" button 
+     * When I’m on the /:commentId/delete  ( only for my comments )
+        *  I can  click "Delete" button that will delete this Comment  
+           * After successfully  deleting  comment i  will be  redirected to photo page  
+        
+
+            
 
 
 
