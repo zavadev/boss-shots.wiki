@@ -112,7 +112,8 @@
 
 * As a logged in user, I can  create a new tag, apply and remove a tag from a photo, read all my tags and associated photos, and delete a tag.
     * When I’m on a /photos/:photoId page:
-        * I can  see all tags for that photo
+        * I can create tags for a photo
+        * I can see all tags for that photo
         * I can click a tag's name to see all of my other photos that tag
         * I can click a button to remove that tag from this specific photo
      * When I’m on the /:userId/tags  page
