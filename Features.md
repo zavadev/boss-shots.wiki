@@ -23,7 +23,7 @@
 ***
 #### `Bonus: Favorites`
 - C - User can favorite pictures
-- R - User can view all the photos they favorites in one page
+- R - User can view all the photos they favorite in one page
 - D - User can unfavorite a photo
 ***
 #### `Bonus: Follows`
