@@ -17,7 +17,7 @@
 - D - User can delete comments they posted
 ***
 #### `4 - Feature: Tags`
-- C - User can add tags to any photo
+- C - User can create and add tags to any photo
 - R - User can view the tags for each corresponding picture
 - D - User can delete tags they added
 ***
