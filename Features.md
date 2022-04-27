@@ -8,7 +8,7 @@
 #### `2 - Feature: Albums`
 - C - User can create albums
 - R - User can view the albums
-- U - User can update an album they created
+- U - User can update the title of their album
 - D - User can delete albums they created
 ***
 #### `3 - Feature: Comments`
