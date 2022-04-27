@@ -54,7 +54,7 @@
             * So that I can log back in easily.
 
 
-### **Photo**
+### **Photos**
 
 
 
@@ -74,7 +74,7 @@
         *  I can click  "Edit" button  that will allow  me to change photo url , title  and discussion 
             * After successfully  editing   photo " Success" massage  will show up  and  it will redirect me to detail  page of this photo
 
-### ** Albums  **
+### **Albums**
 
 
 
