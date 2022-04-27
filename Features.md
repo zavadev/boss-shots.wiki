@@ -1,11 +1,11 @@
 ***
-#### `1 - Feature: Photos - Required 1st feature with Full CRUD`
+#### `1 - Feature: Photos`
 - C - User can add photos with a title
 - R - User can view the pictures and access each picture's own page
 - U - User can update the title of the picture
 - D - User can delete an image they posted
 ***
-#### `2 - Feature: Albums - Required 2nd feature with Full CRUD`
+#### `2 - Feature: Albums`
 - C - User can create albums
 - R - User can view the albums
 - U - User can update an album they created
