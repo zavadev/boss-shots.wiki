@@ -77,7 +77,7 @@
 
 * As a logged in user, I can add  a new Album  change the title  it or delete it  :
     * When I'm on the /albums page:
-        * I can click on the "Add new Album " button  to  create new Album 
+        * I can click on the "Add new Album" button  to  create new Album 
            * After successfully  adding new Album it will redirect me to all my albums 
     * When I'm on on the  /albums/:albumId
         *  I can see all photos in the album 
@@ -104,7 +104,21 @@
         
 
             
+### **Tags**
 
+
+
+
+
+* As a logged in user, I can  create a new tag, apply and remove a tag from a photo, read all my tags and associated photos, and delete a tag.
+    * When I’m on a /photos/:photoId page:
+        * I can  see all tags for that photo
+        * I can click a tag's name to see all of my other photos that tag
+        * I can click a button to remove that tag from this specific photo
+     * When I’m on the /:userId/tags  page
+        *  I can  see a list of all of my tags  
+        *  I can delete a tag from the list which will remove it from all photos
+        *  I can click a tag's name to see all of my photos with that tag
 
 
 
