@@ -88,7 +88,7 @@
         *  I can click  "Edit" button  that will allow  me to change album title 
             * After successfully  editing   album " Success" massage  will show up  and  it will redirect me to this album
 
-**Comments**
+### **Comments**
 
 
 
