@@ -1,0 +1,103 @@
+# **User Stories**
+
+
+## **Users**
+
+
+### **Sign Up**
+
+
+
+* As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
+    * When I'm on the /signup page:
+        * I would like to be able to enter my email, username, and preferred password on a clearly laid out form.
+        * I would like the website to log me in upon successful completion of the sign-up form.
+            * So that I can seamlessly access the site's functionality
+    * When I enter invalid data on the sign-up form:
+        * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
+        * So that I can try again without needing to refill forms I entered valid data into.
+
+
+### **Log in**
+
+
+
+* As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
+    * When I'm on the /login page:
+        * I would like to be able to enter my email and password on a clearly laid out form.
+        * I would like the website to log me in upon successful completion of the lob-up form.
+            * So that I can seamlessly access the site's functionality
+    * When I enter invalid data on the log-up form:
+        * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
+            * So that I can try again without needing to refill forms I entered valid data into.
+
+
+### **Demo User**
+
+
+
+* As an unregistered and unauthorized user, I would like an easy to find and clear button on both the /signup and /login pages to allow me to visit the site as a guest without signing up or logging in.
+    * When I'm on either the /signup or /login pages:
+        * I can click on a Demo User button to log me in and allow me access as a normal user.
+            * So that I can test the site's features and functionality without needing to stop and enter credentials.
+
+
+### **Log Out**
+
+
+
+* As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
+    * While on any page of the site:
+        * I can log out of my account and be redirected to a page displaying recent Meme questions.
+            * So that I can easily log out to keep my information secure.
+        * On that page I can easily access the Log-in form.
+            * So that I can log back in easily.
+
+
+## **Photo**
+
+
+### ** Photos **
+
+
+
+* As a logged in user, I can add  a new photo change it or delete it  :
+    * When I'm on the /photos page:
+        * I can click on the "Add new Photo" button  to post new photo
+           * After successfully  adding new photo it will redirect me to all my photos 
+    * When I'm on on the  /photos/:photoId
+        *  I can see photo details  and comments for this photo 
+    * When Im on the /:photoId/delete ( only for my photos )
+        *  I can  click "Delete" button that will remove this photo 
+           * After successfully  deleting  photo " Success" massage  will show up  and  it will redirect me to all my photos 
+    * When Im on the /:photoId/edit ( only for my photos )
+        *  I can click  "Edit" button  that will allow  me to change photo url , title  and discussion 
+            * After successfully  editing   photo " Success" massage  will show up  and  it will redirect me to detail  page of this photo
+
+### ** Albums  **
+
+
+
+* As a logged in user, I can add  a new Album  change the title  it or delete it  :
+    * When I'm on the /albums page:
+        * I can click on the "Add new Album " button  to  create new Album 
+           * After successfully  adding new Album it will redirect me to all my albums 
+    * When I'm on on the  /albums/:albumId
+        *  I can see all photos in the album 
+    * When Im on the /:albumId/delete  ( only for my Albums  )
+        *  I can  click "Delete" button that will delete this Album 
+           * After successfully  deleting  album " Success" massage  will show up  and  it will redirect me to all my albums  
+    * When Im on the /:albumId/edit ( only for my Albums )
+        *  I can click  "Edit" button  that will allow  me to change album title 
+            * After successfully  editing   album " Success" massage  will show up  and  it will redirect me to this album
+
+    
+ 
+
+
+
+
+
+
+
+** **
