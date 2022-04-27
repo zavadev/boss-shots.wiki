@@ -26,7 +26,7 @@
 | comment     | string    | not null                  |
 * `userId` references `Users` table
 
-## `Images`
+## `Photos`
 ***
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
