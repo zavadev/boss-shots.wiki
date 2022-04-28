@@ -80,7 +80,7 @@
         * I can click on the "Add new Album" button  to  create new Album 
            * After successfully  adding new Album it will redirect me to all my albums 
     * When I'm on on the  /albums/:albumId 
-        *  In the Album page  , there will be button  inside  ,  which will allow you to choose  from your photos or  add a new one
+        *  In the Album page  , there is button  inside  ,  which will allow you to choose  from your photos or  add a new one
         *  I can see all photos in the album 
     * When Im on the /:albumId/delete  ( only for my Albums  )
         *  I can  click "Delete" button that will delete this Album 
