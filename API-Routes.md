@@ -60,3 +60,25 @@ _Update specific album_
 _Delete specific album_
 
 * `DELETE /albums/:albumId`
+
+
+***
+
+## Comments
+_Users can create, read, and delete comments_
+
+_Getting all comments_
+
+* `GET /photos/:photoId`
+
+_Create a comment_
+
+* `POST /photos/:photoId`
+
+_Get one comment_
+
+* `GET /comments/:commentId`
+
+_Delete specific comment_
+
+* `DELETE /comments/:commentId`
