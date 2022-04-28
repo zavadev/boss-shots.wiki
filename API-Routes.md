@@ -75,10 +75,23 @@ _Create a comment_
 
 * `POST /photos/:photoId`
 
-_Get one comment_
-
-* `GET /comments/:commentId`
 
 _Delete specific comment_
 
 * `DELETE /comments/:commentId`
+
+
+***
+## Tags
+_Users can create, read, and delete tags_
+
+_Getting all tags_
+
+* `GET /tags`
+
+_Create a tag_
+
+* `POST /tags`
+
+_Delete specific tag_
+* `DELETE /tags/:tagId`
