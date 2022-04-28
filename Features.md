@@ -19,7 +19,7 @@
 #### `4 - Feature: Tags`
 - C - User can create and add tags to any photo
 - R - User can view the tags for each corresponding picture
-- D - User can delete tags they added
+- D - User can delete tags they added to a photo
 ***
 #### `Bonus: Favorites`
 - C - User can favorite pictures
