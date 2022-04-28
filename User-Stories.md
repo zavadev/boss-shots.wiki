@@ -114,10 +114,11 @@
 * As a logged in user, I can  create a new tag, apply and remove a tag from a photo, read all my tags and associated photos, and delete a tag.
     * When I’m on a /photos/:photoId page:
         * I can create tags for a photo
-        * I can see all tags right under photo till the width of that photo , if there more tags whey will be mowed to next line , tags will have limited  length  so they will  not take a lot space,
+        * I can see all tags right under photo till the width of that photo , if there more tags whey will be moved to next line , tags will 
+          have limited  length  so they will  not take a lot of space
         * I can click a tag's name to see all of my other photos that tag
         * I can click a button to remove that tag from this specific photo ( if its my photo),  and it will remove tag from photo , but this 
-            tag will stay is data base for later use 
+            tag will stay in the tags list  for later use 
      * When I’m on the /:userId/tags  page
         *  I can  see a list of all of my tags  
         *  I can delete a tag from the list which will remove it from all photos
