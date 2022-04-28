@@ -15,10 +15,48 @@ _Users can view profiles_
 
 ## Photos
 _Users can create, read, edit and delete photos_
+
+_Getting all photos_
+
 * `GET /photos`
+
+_Create a photo_
+
 * `POST /photos`
+
+_Get one photo_
+
 * `GET /photos/:photoId`
-* `PUT /photos/:photoId/edit`
-* `DELETE /photos/:photoId/delete`
+
+_Update specific photo_
+
+* `PUT /photos/:photoId`
+
+_Delete specific photo_
+
+* `DELETE /photos/:photoId`
 
 ***
+
+## Albums
+_Users can create, read, edit and delete albums_
+
+_Getting all albums_
+
+* `GET /albums`
+
+_Create an album_
+
+* `POST /albums`
+
+_Get one album_
+
+* `GET /albums/:albumId`
+
+_Update specific album_
+
+* `PUT /albums/:albumId`
+
+_Delete specific album_
+
+* `DELETE /albums/:albumId`
