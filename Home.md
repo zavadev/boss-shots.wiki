@@ -1,4 +1,4 @@
-Welcome to the group5-project wiki!
+Welcome to the BossShots wiki!
 
 ## [API Routes](https://github.com/zavadev/group5-project/wiki/API-Routes)
 API routes that will be used by the frontend routes for accessing the database from the backend.
