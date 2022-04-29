@@ -44,7 +44,6 @@
 | id          | integer   | not null, primary key     |
 | user_id      | integer   | not null, foreign key     |
 | photo_id     | integer   | not null, foreign key     |
-| favorited   | boolean   | not null                  |
 * `user_id` references `Users` table
 * `photo_id` references `Photos` table
 
