@@ -4,8 +4,8 @@
          photos: {},
          albums: {},
          tags: {},
-         falows: [],
-         falowers: [],
+         follows: [],
+         followers: [],
          favorites: [],
 
     }
@@ -157,6 +157,6 @@
 
     state.favorites = [photo_id1, photo_id2, photo_id3]
 
-    state.falowers = [user_id1, user_id2, user_id3]
+    state.followers = [user_id1, user_id2, user_id3]
 
-    state.falows = [user_id1, user_id2, user_id3]
+    state.follow= [user_id1, user_id2, user_id3]
