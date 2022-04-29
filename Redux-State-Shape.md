@@ -137,10 +137,19 @@
     state.albums[id].photos = [id1, id2, id3]
 
     state.tags = {
+          id: {
 
            id,
            tag_name,
            photos: []
+
+             }
+
+          id2:{
+               ...
+              }
+           
+      
 
     }
 
